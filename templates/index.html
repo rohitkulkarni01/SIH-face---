@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MP Police - Home</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #1a2a6c;  /* fallback for old browsers */
+            background: -webkit-linear-gradient(to right, #fdbb2d, #b21f1f, #1a2a6c);  /* Chrome 10-25, Safari 5.1-6 */
+            background: linear-gradient(to right, #fdbb2d, #b21f1f, #1a2a6c); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        header {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 30px;
+            font-weight: bold;
+        }
+        .container {
+            display: flex;
+            width: 100%;
+            flex: 1;
+            padding: 20px;
+        }
+        .left {
+            width: 50%;
+            background-color: black;
+            color: white;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 4px 0px 10px rgba(0, 0, 0, 0.1);
+        }
+        .right {
+            width: 70%;
+            padding: 50px;
+            background-image: url('https://c.ndtvimg.com/2024-01/qlqc5ceg_madhya-pradesh-police_625x300_03_January_24.jpg');
+            background-size: cover;
+            background-position: center;
+            color: black;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+        h2 {
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+        a.button {
+            display: inline-block;
+            width: 220px;
+            padding: 15px;
+            margin: 15px;
+            font-size: 18px;
+            background-color: #1abc9c;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+        a.button:hover {
+            background-color: #16a085;
+        }
+        a.button.animate {
+            transform: scale(1.1);
+            transition: transform 0.3s ease;
+        }
+        .contact-info {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: left;
+        }
+        .contact-info h2 {
+            margin: 0 0 10px 0;
+            font-size: 20px;
+            color: #1abc9c;
+        }
+        .contact-info p {
+            margin: 5px 0;
+            color: #ecf0f1;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        MP Police
+    </header>
+    <div class="container">
+        <div class="left">
+            <h2>Choose Detection Type</h2>
+            <a href="{{url_for('criminal_detection')}}" id="criminal-detection" class="button">Criminal Detection</a>
+            <a href="{{url_for('missing_people')}}" id="missing-people" class="button">Missing People</a>
+            <a href="{{url_for('both')}}" id="both" class="button">Surveillance & Monitoring</a>
+        </div>
+        <div class="right">
+            <h2>Welcome to MP Police Detection System</h2>
+            <div class="contact-info">
+                <h3>Technical Support</h3>
+                <p>Phone: +91-12345-67890</p>
+                <p>Email: info@mppolice.gov.in</p>
+                <p>For emergencies, please call 100.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Get all buttons
+        const buttons = document.querySelectorAll('.button');
+
+        buttons.forEach(button => {
+            button.addEventListener('click', function() {
+                // Add the animation class
+                this.classList.add('animate');
+                // Remove the animation class after 300ms
+                setTimeout(() => {
+                    this.classList.remove('animate');
+                }, 300);
+            });
+        });
+    </script>
+</body>
+</html>

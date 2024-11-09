@@ -1,0 +1,108 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Header */
+  .header {
+    background-color: #003366;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+  }
+  
+  .header .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+  }
+  
+  .navbar a {
+    color: #ffffff;
+    margin: 0 15px;
+    text-decoration: none;
+  }
+  
+  .navbar a.emergency {
+    color: #ff6666;
+    font-weight: bold;
+  }
+  
+  /* Hero Section */
+  .hero {
+    background: url('police-banner.jpg') no-repeat center center/cover;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+  }
+  
+  .hero h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+  }
+  
+  .hero p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+  }
+  
+  .hero .btn {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 1em;
+    cursor: pointer;
+    background-color: #003366;
+    color: white;
+    border: none;
+    border-radius: 5px;
+  }
+  
+  /* Sections */
+  section {
+    padding: 40px 20px;
+    text-align: center;
+  }
+  
+  .about, .services, .tips, .contact {
+    background-color: #f9f9f9;
+    margin: 20px 0;
+  }
+  
+  h2 {
+    font-size: 2em;
+    color: #003366;
+    margin-bottom: 20px;
+  }
+  
+  .service-list, .tip-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .service-item, .tip-item, .fact {
+    background-color: #003366;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    width: 150px;
+  }
+  
+  /* Footer */
+  .footer {
+    background-color: #003366;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .footer .social-media a {
+    color: #ffffff;
+    margin: 0 10px;
+    text-decoration: none;
+  }
+  
