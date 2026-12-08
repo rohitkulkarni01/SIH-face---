@@ -1,0 +1,23 @@
+{
+  "apj_abdul_kalam.jpg": {
+    "name": "Dr. A. P. J. Abdul Kalam",
+    "role": "11th President of India & Aerospace Scientist",
+    "links": [
+      "https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam"
+    ]
+  },
+  "ratan_tata.jpg": {
+    "name": "Ratan Naval Tata",
+    "role": "Industrialist & Former Chairman, Tata Sons",
+    "links": [
+      "https://en.wikipedia.org/wiki/Ratan_Tata"
+    ]
+  },
+  "sundar_pichai.jpg": {
+    "name": "Sundar Pichai",
+    "role": "CEO, Alphabet Inc. & Google",
+    "links": [
+      "https://en.wikipedia.org/wiki/Sundar_Pichai"
+    ]
+  }
+}

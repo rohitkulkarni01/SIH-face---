@@ -1,0 +1,9 @@
+face_recognition
+dlib
+opencv-python-headless
+numpy
+Pillow
+requests
+ddgs
+gradio>=5.0.0
+spaces
